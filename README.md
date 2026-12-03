@@ -12,7 +12,7 @@ My portfolio website where I spend a lot of my time learning, experimenting, and
 
 ## Running Locally
 
-This application written using Node.js v20+.
+This application written using Node.js v24 (see `.node-version`).
 
 ```bash
 git clone git@github.com:codebycorey/codebycorey.com.git
@@ -22,4 +22,4 @@ cp .env.example .env
 pnpm dev
 ```
 
-Fill in `.env` with your API keys
+Set `PUBLIC_CONVEX_URL` in `.env`; it is the only environment variable needed.
