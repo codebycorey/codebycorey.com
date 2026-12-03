@@ -34,5 +34,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 
-# claude code
-.claude/
+# claude code (track shared commands/settings only)
+.claude/*
+!.claude/commands/
+!.claude/settings.json
